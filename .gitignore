@@ -19,6 +19,7 @@ analysis_results.json
 deep_analysis.json
 task_classification.json
 submission.zip
+neurogolf/results/
 task370.onnx
 028_*.json
 044_*.json
