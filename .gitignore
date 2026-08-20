@@ -1,0 +1,24 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+
+# third-party downloaded solutions
+pre-solved/
+
+# raw ARC task data (re-downloadable)
+neurogolf-2026/
+
+# generated artifacts & caches
+onnxruntime_profile__*.json
+scores_cache*.json
+correctness_cache.json
+correctness_real.json
+profile_results.json
+analysis_results.json
+deep_analysis.json
+task_classification.json
+submission.zip
+task370.onnx
+028_*.json
+044_*.json
